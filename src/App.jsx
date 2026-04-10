@@ -76,6 +76,7 @@ function App() {
         )))
         :
         (
+          // Loading message
           <>
             <h2>Loading new questions... (this takes about 5 seconds)</h2>
             {helperMessage && (
